@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>NOXSTUDIO</title>
+
+<style>
+body {
+    margin: 0;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+h1 {
+    color: #00ffcc;
+    font-size: 50px;
+    letter-spacing: 3px;
+    transition: opacity 1s;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1 id="title">NOXSTUDIO</h1>
+
+<script>
+// بعد 4 ثواني تختفي
+setTimeout(function() {
+    document.getElementById("title").style.opacity = "0";
+}, 4000);
+</script>
+
+</body>
+</html>
